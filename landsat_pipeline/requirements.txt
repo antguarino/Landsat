@@ -1,0 +1,7 @@
+earthengine-api
+numpy
+pandas
+rasterio
+matplotlib
+requests
+Pillow
